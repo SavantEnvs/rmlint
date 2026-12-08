@@ -1,0 +1,11 @@
+-D
+-j
+--partial-hidden
+-r
+-f
+-b
+-e
+-i
+--equal
+/etc/passwd
+/etc/group

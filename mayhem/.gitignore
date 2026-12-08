@@ -1,0 +1,2 @@
+# objects mayhem/build.sh compiles in place (upstream's *.o rule covers these too)
+*.o

@@ -1,0 +1,9 @@
+-k
+-m
+/etc
+//
+/usr/share/common-licenses
+-Z
+-1
+-t
+4

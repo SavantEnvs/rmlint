@@ -1,0 +1,94 @@
+[
+ {
+  "description": "rmlint json-dump of lint files",
+  "cwd": "/tmp/",
+  "args": "rmlint /etc -T df,ef,ed,bl",
+  "version": "2.11.0",
+  "rev": "fd20430e",
+  "progress": 0,
+  "checksum_type": "blake2b",
+  "merge_directories": false
+ },
+ {
+  "id": 729592092,
+  "type": "emptydir",
+  "path": "/etc/systemd/user",
+  "size": 0,
+  "depth": 2,
+  "inode": 0,
+  "disk_id": 0,
+  "is_original": false
+ },
+ {
+  "id": 1585437837,
+  "type": "emptyfile",
+  "path": "/etc/environment",
+  "size": 0,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "is_original": false
+ },
+ {
+  "id": 190726210,
+  "type": "duplicate_file",
+  "progress": 83,
+  "checksum": "2e4c726e7c2d71468600fbf316b8d2d04bd062ed3ad5c83e7d37ee47bc9d9a245a1c26865867d53f7b18b8ef1fabb0c7c71a946f2201570ae6232f47d4ac7ab8",
+  "path": "/etc/magic",
+  "size": 111,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "is_original": true,
+  "twins": 2
+ },
+ {
+  "id": 3547020559,
+  "type": "duplicate_file",
+  "progress": 83,
+  "checksum": "2e4c726e7c2d71468600fbf316b8d2d04bd062ed3ad5c83e7d37ee47bc9d9a245a1c26865867d53f7b18b8ef1fabb0c7c71a946f2201570ae6232f47d4ac7ab8",
+  "path": "/etc/magic.mime",
+  "size": 111,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "is_original": false,
+  "twins": 2
+ },
+ {
+  "id": 1287726462,
+  "type": "duplicate_file",
+  "progress": 83,
+  "checksum": "1141e30f0703e7a94c94798994acd96305b16741e5408c9aac4c7c04ae2e6b9f1869639bb9e41ebe086cc4063a0d195ae9306d13c1cb4e17756a876da599814a",
+  "path": "/etc/subgid",
+  "size": 60,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "is_original": true,
+  "twins": 2
+ },
+ {
+  "id": 1068060128,
+  "type": "duplicate_file",
+  "progress": 83,
+  "checksum": "1141e30f0703e7a94c94798994acd96305b16741e5408c9aac4c7c04ae2e6b9f1869639bb9e41ebe086cc4063a0d195ae9306d13c1cb4e17756a876da599814a",
+  "path": "/etc/subuid",
+  "size": 60,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "is_original": false,
+  "twins": 2
+ },
+ {
+  "aborted": false,
+  "progress": 100,
+  "total_files": 547,
+  "ignored_files": 4,
+  "ignored_folders": 0,
+  "duplicates": 39,
+  "duplicate_sets": 15,
+  "total_lint_size": 1207
+ }
+]

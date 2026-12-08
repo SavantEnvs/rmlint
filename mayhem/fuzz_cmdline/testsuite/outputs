@@ -1,0 +1,10 @@
+-o
+json:out.json
+-O
+sh:out.sh
+-c
+sh:handler=clone,remove
+-c
+json:unique
+-a
+blake3

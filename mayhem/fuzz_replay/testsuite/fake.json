@@ -1,0 +1,72 @@
+[
+ {
+  "description": "rmlint json-dump of lint files",
+  "cwd": "/tmp/",
+  "args": "rmlint /etc -T df,ef,ed,bl",
+  "version": "2.11.0",
+  "rev": "fd20430e",
+  "progress": 0,
+  "checksum_type": "blake2b",
+  "merge_directories": false
+ },
+ {
+  "type": "duplicate_file",
+  "path": "/etc/networks",
+  "size": 60,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "checksum": "00112233445566778899aabbccddeeff",
+  "is_original": true
+ },
+ {
+  "type": "duplicate_file",
+  "path": "/etc/subgid",
+  "size": 60,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "checksum": "00112233445566778899aabbccddeeff",
+  "is_original": false
+ },
+ {
+  "type": "duplicate_file",
+  "path": "/etc/subuid",
+  "size": 60,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "checksum": "00112233445566778899aabbccddeeff",
+  "is_original": false
+ },
+ {
+  "type": "duplicate_file",
+  "path": "/etc/subgid-",
+  "size": 40,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "checksum": "0123456789abcdef",
+  "is_original": false
+ },
+ {
+  "type": "duplicate_file",
+  "path": "/etc/subuid-",
+  "size": 40,
+  "depth": 1,
+  "inode": 0,
+  "disk_id": 0,
+  "checksum": "0123456789abcdef",
+  "is_original": true
+ },
+ {
+  "aborted": false,
+  "progress": 100,
+  "total_files": 547,
+  "ignored_files": 4,
+  "ignored_folders": 0,
+  "duplicates": 39,
+  "duplicate_sets": 15,
+  "total_lint_size": 1207
+ }
+]

@@ -1,0 +1,8 @@
+-s
+10kB-1.5GiB
+--sweep-size
+4G
+--clamp-low
+1MB
+--clamp-top
+2T
